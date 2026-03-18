@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Оцінка ризиків проєкту</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .currency-group { display: flex; gap: 10px; }
+        .currency-group input { flex: 2; }
+        .currency-group select { flex: 1; padding: 10px; border-radius: 6px; border: 1px solid #ccc; }
+        .info-box { background: #fff3cd; border-left: 4px solid #ffc107; padding: 15px; margin-top: 25px; border-radius: 4px; font-size: 13px; color: #555; line-height: 1.5; }
+        .info-box h4 { margin-top: 0; color: #333; margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+    <div class="card" style="width: 450px;">
+        <h2>Аналіз ризику проєкту</h2>
+        
+        <div id="alertBox" class="alert hidden"></div>
+
+        <div class="input-group">
+            <label>Доступний бюджет:</label>
+            <div class="currency-group">
+                <input type="number" id="budget" min="1" placeholder="Наприклад: 50000">
+                <select id="currency">
+                    <option value="USD">USD ($)</option>
+                    <option value="EUR">EUR (€)</option>
+                    <option value="UAH">UAH (₴)</option>
+                </select>
+            </div>
+        </div>
+        
+        <div class="input-group">
+            <label>Оціночна вартість проєкту (потреба):</label>
+            <input type="number" id="cost" min="1" placeholder="Наприклад: 65000">
+        </div>
+
+        <div class="input-group">
+            <label>Досвід команди (0 - 100%):</label>
+            <input type="number" id="experience" min="0" max="100" placeholder="Наприклад: 80">
+        </div>
+
+        <div class="input-group">
+            <label>Складність технологій (0 - 100%):</label>
+            <input type="number" id="complexity" min="0" max="100" placeholder="Наприклад: 60">
+        </div>
+
+        <div class="input-group">
+            <label>Завантаженість учасників (0 - 100%):</label>
+            <input type="number" id="load" min="0" max="100" placeholder="Наприклад: 90">
+        </div>
+
+        <button id="calcBtn">Оцінити ймовірність зриву</button>
+
+        <div id="resultBox" class="result hidden">
+            <p id="resultText" style="font-size: 18px;"></p>
+        </div>
+
+        <div class="info-box">
+            <h4>💡 Як правильно оцінити параметри?</h4>
+            <strong>Досвід (0-100%):</strong> 100% — команда вже робила точно такий проєкт кілька разів. 50% — є базові знання, але доведеться багато вчитися. 0% — абсолютно нова сфера.<br><br>
+            <strong>Складність (0-100%):</strong> 100% — використання інноваційних, ще не перевірених технологій, багато інтеграцій. 20% — шаблонна робота (наприклад, звичайний лендінг).<br><br>
+            <strong>Завантаженість (0-100%):</strong> Скільки робочого часу команда присвятить саме цьому проєкту. 100% — команда працює без вихідних або паралельно веде інші важкі проєкти. 30% — команда вільна і сфокусована.
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

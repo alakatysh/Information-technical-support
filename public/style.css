@@ -1,0 +1,103 @@
+:root {
+    --primary: #7b1fa2;  
+    --primary-hover: #4a148c; 
+    --card-bg: #ffffff; 
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:#ece3fa;;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 25px 0;
+    box-sizing: border-box;
+    transition: background-color 0.3s;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(123, 31, 162, 0.15);
+    width: 450px;
+    border-top: 6px solid var(--primary); 
+}
+
+h2 { 
+    text-align: center; 
+    color: var(--primary); 
+    margin-top: 0; 
+}
+
+.hint { font-size: 12px; color: #666; text-align: center; margin-bottom: 20px; }
+.input-group { margin-bottom: 15px; }
+label { display: block; font-weight: bold; margin-bottom: 5px; font-size: 14px; color: #333; }
+
+input, select { 
+    width: 100%; 
+    padding: 10px; 
+    border: 1.5px solid #d1c4e9; 
+    border-radius: 6px; 
+    box-sizing: border-box; 
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: 0 0 5px rgba(123, 31, 162, 0.3);
+}
+
+.currency-group { display: flex; gap: 10px; }
+.currency-group input { flex: 2; }
+.currency-group select { flex: 1; }
+
+button { 
+    width: 100%; 
+    padding: 14px; 
+    background: var(--primary); 
+    color: white; 
+    border: none; 
+    border-radius: 8px; 
+    font-weight: bold; 
+    font-size: 15px;
+    cursor: pointer; 
+    transition: background 0.3s, transform 0.1s;
+}
+
+button:hover { 
+    background: var(--primary-hover); 
+}
+
+button:active {
+    transform: scale(0.98); 
+}
+
+.alert { padding: 12px; border-radius: 6px; margin-bottom: 15px; font-size: 14px; text-align: center; }
+.alert.error { background: #ffebee; color: #c62828; border: 1px solid #ef9a9a; }
+
+.result { 
+    margin-top: 25px; 
+    padding: 20px; 
+    text-align: center; 
+    border-radius: 8px; 
+    background: #f3e5f5; 
+    border: 1px dashed var(--primary);
+}
+
+.hidden { display: none; }
+
+.info-box { 
+    background: #fdfbf7; 
+    border-left: 4px solid var(--primary); 
+    padding: 15px; 
+    margin-top: 25px; 
+    border-radius: 4px; 
+    font-size: 13px; 
+    color: #555; 
+    line-height: 1.6; 
+}
+.info-box h4 { margin-top: 0; color: var(--primary); margin-bottom: 8px; }
