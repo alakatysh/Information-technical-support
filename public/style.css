@@ -12,7 +12,7 @@ body {
     align-items: center;
     min-height: 100vh;
     margin: 0;
-    padding: 25px 0;
+    padding: 10px 0;
     box-sizing: border-box;
     transition: background-color 0.3s;
 }
@@ -101,3 +101,33 @@ button:active {
     line-height: 1.6; 
 }
 .info-box h4 { margin-top: 0; color: var(--primary); margin-bottom: 8px; }
+
+.export-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.export-group button {
+    flex: 1; 
+    margin-top: 0;
+    padding: 8px; 
+    font-size: 13px; 
+    font-weight: normal; 
+}
+
+.btn-excel {
+    background-color: #217346;
+    color: white;
+}
+
+.btn-json {
+    background-color: #f1c40f;
+    color: white; 
+}
+
+.input-error {
+    border-color: #c62828 !important;
+    background-color: #ffebee !important;
+    box-shadow: 0 0 5px rgba(198, 40, 40, 0.4) !important;
+}
